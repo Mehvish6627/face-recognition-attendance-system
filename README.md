@@ -109,10 +109,10 @@ Registered face photos, face encodings, the local attendance database and genera
 
 ## Author
 
-**Mehvish**  
+**Mehvish Qazi**  
 GitHub: [@Mehvish6627](https://github.com/Mehvish6627)
 
-Signature: *Mehvish*
+Signature: *Mehvish Qazi*
 
 ---
 
