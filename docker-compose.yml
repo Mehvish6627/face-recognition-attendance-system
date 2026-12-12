@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  face_attendance:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: face_attendance_system
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./data:/app/data
+    devices:
+      # This mapping gives the container access to the host machine's webcam.
+      # If your webcam is at /dev/video1, change this line accordingly.
+      - /dev/video0:/dev/video0
+    restart: unless-stopped
+    environment:
+      - TZ=Asia/Karachi # Adjust timezone as needed for attendance timestamps

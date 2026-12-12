@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment and secrets
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+._*
+*.log
+
+# Local personal and runtime data
+data/attendance.db
+data/known_faces/*
+!data/known_faces/.gitkeep
+data/photos/*
+!data/photos/.gitkeep
+data/reports/*
+!data/reports/.gitkeep
